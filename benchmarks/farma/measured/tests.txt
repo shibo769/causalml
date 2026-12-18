@@ -1,0 +1,23 @@
+test_exact_interaction_with_nonzero_control_intercept (test_farma.TestFarma.test_exact_interaction_with_nonzero_control_intercept) ... ok
+test_noisy_replications_match_independent_rank_one_example (test_farma.TestFarma.test_noisy_replications_match_independent_rank_one_example) ... ok
+test_projection_basis_excludes_regression_rows (test_farma.TestFarma.test_projection_basis_excludes_regression_rows) ... ok
+test_reject_collinear_outcome_design (test_farma.TestFarma.test_reject_collinear_outcome_design) ... ok
+test_reject_invalid_inputs (test_farma.TestFarma.test_reject_invalid_inputs) ... ok
+test_reject_tiny_arm (test_farma.TestFarma.test_reject_tiny_arm) ... ok
+test_reject_unavailable_training_rank (test_farma.TestFarma.test_reject_unavailable_training_rank) ... ok
+test_repeatable_without_modifying_inputs (test_farma.TestFarma.test_repeatable_without_modifying_inputs) ... ok
+test_two_factors_per_panel_with_rotation_and_negative_direct_effect (test_farma.TestFarma.test_two_factors_per_panel_with_rotation_and_negative_direct_effect) ... ok
+test_zero_indirect_path_despite_interaction (test_farma.TestFarma.test_zero_indirect_path_despite_interaction) ... ok
+Wrote 683 rows
+Generation seconds 0.012
+test_chunk_and_fold_independence (test_stream.TestStream.test_chunk_and_fold_independence) ... ok
+test_constant_panels (test_stream.TestStream.test_constant_panels) ... ok
+test_nonfinite (test_stream.TestStream.test_nonfinite) ... ok
+Wrote 80 rows
+Generation seconds 0.004
+test_truncated (test_stream.TestStream.test_truncated) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.903s
+
+OK
